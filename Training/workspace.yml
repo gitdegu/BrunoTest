@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "Training"
+  type: workspace
+
+collections:
+  - name: "Test_Calls"
+    path: "collections/Test_Calls"
+
+specs:
+
+docs: ''

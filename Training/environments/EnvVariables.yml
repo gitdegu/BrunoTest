@@ -1,0 +1,5 @@
+name: EnvVariables
+variables:
+  - name: baseURL
+    value: http://universities.hipolabs.com
+    description: ""
