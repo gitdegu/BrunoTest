@@ -1,7 +1,9 @@
 info:
-  name: CANADA
+  name: South_America
   type: folder
   seq: 3
+  tags:
+    - south_america
 
 request:
   auth: inherit

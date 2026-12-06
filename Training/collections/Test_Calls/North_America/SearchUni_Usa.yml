@@ -2,6 +2,8 @@ info:
   name: SearchUni_Usa
   type: http
   seq: 1
+  tags:
+    - north_america
 
 http:
   method: GET

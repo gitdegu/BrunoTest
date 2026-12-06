@@ -2,6 +2,8 @@ info:
   name: ASIA
   type: folder
   seq: 2
+  tags:
+    - asia
 
 request:
   auth: inherit

@@ -2,6 +2,8 @@ info:
   name: SearchUni_India
   type: http
   seq: 1
+  tags:
+    - asia
 
 http:
   method: GET

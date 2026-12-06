@@ -1,7 +1,9 @@
 info:
-  name: USA
+  name: North_America
   type: folder
   seq: 1
+  tags:
+    - north_america
 
 request:
   auth: inherit
