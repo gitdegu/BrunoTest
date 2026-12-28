@@ -1,7 +1,7 @@
 info:
-  name: SearchUni_SouthAmerica
+  name: SearchUni_SouthAmericaBrazil copy
   type: http
-  seq: 4
+  seq: 2
 
 http:
   method: GET
@@ -15,7 +15,7 @@ http:
 runtime:
   variables:
     - name: country
-      value: Tiawan
+      value: Colombia
   scripts:
     - type: after-response
       code: |-
