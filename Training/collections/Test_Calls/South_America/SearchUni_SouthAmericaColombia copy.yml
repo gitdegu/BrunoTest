@@ -1,7 +1,7 @@
 info:
-  name: SearchUni_SouthAmericaColombia
+  name: SearchUni_SouthAmericaColombia copy
   type: http
-  seq: 4
+  seq: 3
 
 http:
   method: GET
@@ -15,8 +15,10 @@ http:
 runtime:
   variables:
     - name: country
-      value: Brazil
+      value: Argentina
   scripts:
+    - type: before-request
+      code: bru.setVar('country','Colombia');
     - type: after-response
       code: |-
         test("Check the status 200", function(){
