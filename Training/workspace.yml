@@ -6,6 +6,8 @@ info:
 collections:
   - name: "Test_Calls"
     path: "collections/Test_Calls"
+  - name: "API"
+    path: "collections/API"
 
 specs:
 

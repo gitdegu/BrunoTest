@@ -21,8 +21,18 @@ runtime:
   scripts:
     - type: after-response
       code: |-
+        const { CheckResponse } = require('./common');
+
+        var actualJson = res.getBody();
+
         test("Check the status 200", function(){
           expect(res.getStatus()).to.equal(200);
+        })
+
+        test("Check the response is not empty ", function(){
+          if(!CheckResponse(actualJson)){
+            expect.fail('Failed - Something went wrong');
+          }
         })
 
 settings:
