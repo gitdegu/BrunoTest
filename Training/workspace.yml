@@ -8,6 +8,8 @@ collections:
     path: "collections/Test_Calls"
   - name: "API"
     path: "collections/API"
+  - name: "API Test"
+    path: "collections/API Test"
 
 specs:
 
